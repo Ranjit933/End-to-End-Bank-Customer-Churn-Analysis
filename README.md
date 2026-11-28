@@ -1,4 +1,4 @@
-## 🚀 Live Demo
+##  Live Project Demo
 
 **Try the app:** [https://bank-churn-predictor-nnd1.onrender.com](https://bank-churn-predictor-nnd1.onrender.com)
 
