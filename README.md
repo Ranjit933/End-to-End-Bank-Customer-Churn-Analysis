@@ -1,3 +1,11 @@
+## 🚀 Live Demo
+
+**Try the app:** [https://bank-churn-predictor-nnd1.onrender.com](https://bank-churn-predictor-nnd1.onrender.com)
+
+Enter a customer's details (country, age, balance, products, activity) and the app shows their churn probability, a risk level, and suggested retention actions.
+
+> Note: the app is hosted on Render's free plan, so it may take 30–60 seconds to wake up if it has been idle.
+
 ### **1. Project Overview & Business Value**
 
 **The Problem:** Customer attrition, or "churn," is a critical challenge for banking institutions. It is significantly more expensive to acquire a new customer than to retain an existing one.
