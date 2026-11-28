@@ -12,6 +12,35 @@ Enter a customer's details (country, age, balance, products, activity) and the a
 
 **The Solution:** This project utilizes a dataset of 10,000 customers across France, Germany, and Spain to build a predictive model that identifies high-risk customers likely to close their accounts. By identifying these individuals early, the bank can apply targeted retention strategies to preserve revenue.
 
+--
+## 📸 App Screenshots
+
+### Churn prediction
+Enter a customer's details in the sidebar and get the churn probability with a risk level.
+
+![Main](https://github.com/Ranjit933/End-to-End-Bank-Customer-Churn-Analysis/blob/main/app_image/1.png)
+
+
+### Factors to note and suggested actions
+Rule-based notes (from the EDA) and retention suggestions for each risk level.
+
+![Bottom](https://github.com/Ranjit933/End-to-End-Bank-Customer-Churn-Analysis/blob/main/app_image/2.png)
+
+### Data insights
+Churn rate by country and by gender in the training data. Germany has the highest churn (32.4%).
+
+![Graphs](https://github.com/Ranjit933/End-to-End-Bank-Customer-Churn-Analysis/blob/main/app_image/3.png) 
+
+### Model comparison
+Test-set results for all five models. XGBoost is used in the app.
+
+![Model Evaluation](https://github.com/Ranjit933/End-to-End-Bank-Customer-Churn-Analysis/blob/main/app_image/4.png) 
+
+### About the app
+How the pipeline works and how to read the probabilities.
+
+![About](https://github.com/Ranjit933/End-to-End-Bank-Customer-Churn-Analysis/blob/main/app_image/5.png) 
+
 ---
 
 ### **2. Technical Pipeline Flow**
